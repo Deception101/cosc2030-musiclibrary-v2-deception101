@@ -31,3 +31,9 @@ This program is being made into a music streaming library. It'll track songs, ar
 # Data structure chosen
 
 I chose `vector<Song> songs` in the `Playlist` class. It stores the songs in the playlist. The `addSong()` function adds songs, and `display()` prints them. The sorting function is in `Playlist` because that is where the vector is stored.
+
+### Sorted output
+
+![Sorted playlist output](sorted-output.png)
+
+The songs are sorted alphabetically by song title (A to Z) using insertion sort, `Playlist::sortByTitle()`. The "Before sorting" list shows the order the songs were added, and "After sorting" shows the same songs in title order.
