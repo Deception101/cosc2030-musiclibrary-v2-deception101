@@ -54,5 +54,28 @@ int main()
     cout << "----- FRIEND FUNCTION -----" << endl;
     showCollectionInfo(playlist);
 
+    // ---- NEW: demonstrate sorting (Week 13) ----
+    // Build a playlist with the songs deliberately out of order
+    Playlist sortDemo("Sorting Demo", 0);
+    sortDemo.addSong(Song("Tennessee Whiskey", Artist("Chris Stapleton", "Country", "USA", 5),
+                          "Traveller", 293, "Country", 2015));
+    sortDemo.addSong(Song("Ring of Fire", Artist("Johnny Cash", "Country", "USA", 90),
+                          "Ring of Fire: The Best of Johnny Cash", 158, "Country", 1963));
+    sortDemo.addSong(song);
+    sortDemo.addSong(Song("Jolene", Artist("Dolly Parton", "Country", "USA", 50),
+                          "Jolene", 161, "Country", 1973));
+
+    cout << endl;
+    cout << "----- SORTING (INSERTION SORT BY TITLE) -----" << endl;
+    cout << "Before sorting:" << endl;
+    for (const Song& s : sortDemo.getSongs())
+        cout << "  " << s.getTitle() << " - " << s.getArtist().getName() << endl;
+
+    sortDemo.sortByTitle();
+
+    cout << "After sorting:" << endl;
+    for (const Song& s : sortDemo.getSongs())
+        cout << "  " << s.getTitle() << " - " << s.getArtist().getName() << endl;
+
     return 0;
 }
