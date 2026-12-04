@@ -23,6 +23,23 @@ void Playlist::addSong(const Song& song)
     numberOfSongs = songs.size();
 }
 
+void Playlist::sortByTitle()
+{
+    for (size_t i = 1; i < songs.size(); i++)
+    {
+        Song key = songs[i];                  
+        int j = static_cast<int>(i) - 1;
+
+        while (j >= 0 && songs[j].getTitle() > key.getTitle())
+        {
+            songs[j + 1] = songs[j];
+            j--;
+        }
+        songs[j + 1] = key;                   
+        
+    }
+}
+
 vector<Song> Playlist::getSongs() const
 {
     return songs;

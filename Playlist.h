@@ -20,6 +20,8 @@ public:
 
     void addSong(const Song& song);
 
+    void sortByTitle();                                             // <-- NEW
+
     vector<Song> getSongs() const;
 
     void setSongs(vector<Song> s);
