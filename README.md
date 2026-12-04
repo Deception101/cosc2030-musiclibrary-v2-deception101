@@ -24,3 +24,10 @@ This program is being made into a music streaming library. It'll track songs, ar
 
 ### New Classes
 ![New Classes UML](uml-new-classes.png)
+
+
+### week 13 sorting algorithm
+
+# Data structure chosen
+
+I chose `vector<Song> songs` in the `Playlist` class. It stores the songs in the playlist. The `addSong()` function adds songs, and `display()` prints them. The sorting function is in `Playlist` because that is where the vector is stored.
